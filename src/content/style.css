@@ -1,4 +1,4 @@
-.blur img[src^='https://i.ytimg.com/vi/'],
+.blur img[src^='https://i.ytimg.com/vi'],
 .blur .ytp-videowall-still-image,
 .blur .ytp-modern-videowall-still-image,
 :has(.blur:hover) #video-preview video {
@@ -9,7 +9,7 @@
 }
 
 .unblur :is(
-  .blur img[src^='https://i.ytimg.com/vi/']:hover,
+  .blur img[src^='https://i.ytimg.com/vi']:hover,
   .blur:hover .ytp-videowall-still-image,
   .blur:hover .ytp-modern-videowall-still-image,
 ),
