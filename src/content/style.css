@@ -11,7 +11,7 @@
 .unblur :is(
   .blur img[src^='https://i.ytimg.com/vi']:hover,
   .blur:hover .ytp-videowall-still-image,
-  .blur:hover .ytp-modern-videowall-still-image,
+  .blur:hover .ytp-modern-videowall-still-image
 ),
 :has(.unblur):has(.blur:hover) #video-preview [playing] video {
   filter: unset;
